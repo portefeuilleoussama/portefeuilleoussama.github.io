@@ -11,3 +11,5 @@ main:
     url: /evaluation/
   - title: "Stage"
     url: /stage/
+  - title: "Réalisations"
+    url: /realisations/
