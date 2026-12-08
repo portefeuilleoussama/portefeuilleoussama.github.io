@@ -28,7 +28,6 @@ Pas votre portfolio typique. Je ne suis pas ici pour impressionner avec des buzz
 <div style="text-align: justify;">
 Ma passion pour la finance n’est pas théorique, mais née dans le concret. En mars 2020, alors que les marchés s’effondraient, j’ai transformé un compte de trading de 2 500 $ en environ 8 000 $ en un peu plus de 8 jours. De la chance? Assurément. Mais pour moi, c’était une étincelle.</div>
 <br>
-[Voir les relevés de ces 8 jours ici (PDF)](https://drive.google.com/file/d/1RkJtQcP05YW_PlSHcLak1HtyUZzhCkDx/view)<br>
 <div style="text-align: justify;">
 Depuis, je continue de trader en parallèle — surtout des indices et des matières premières. Après mon baccalauréat et une expérience comme conseiller financier, j’ai voulu en apprendre encore plus. Alors je suis retourné aux études pour faire un diplôme de deuxième cycle.</div>
 
