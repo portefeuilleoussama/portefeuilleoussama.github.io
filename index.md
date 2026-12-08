@@ -28,7 +28,7 @@ Pas votre portfolio typique. Je ne suis pas ici pour impressionner avec des buzz
 
 Ma passion pour la finance n’est pas théorique, mais née dans le concret. En mars 2020, alors que les marchés s’effondraient, j’ai transformé un compte de trading de 2 500 $ en environ 8 000 $ en un peu plus de 8 jours. De la chance? Assurément. Mais pour moi, c’était une étincelle.
 
-Depuis, je continue de trader en parallèle — surtout des indices et des matières premières. Après mon baccalauréat et une expérience comme conseiller financier, j’ai voulu en apprendre encore plus. Alors je suis retourné aux études pour faire un diplôme de deuxième cycle.
+Depuis, je continue de trader en parallèle, surtout des indices et des matières premières. Après mon baccalauréat et une expérience comme conseiller financier, j’ai voulu en apprendre encore plus. Alors je suis retourné aux études pour faire un diplôme de deuxième cycle.
 
 ---
 
@@ -38,7 +38,7 @@ Nouveau gradué de la finance à Montréal, j’essaie de faire ma place dans le
 
 Voir [certification CFA](https://credentials.cfainstitute.org/bac09a70-35c6-4d87-aa36-e27cf18d39cb#acc.5faA8k47) et [résultats d’examen](https://drive.google.com/file/d/1kF1zjifCWS4xEkIPQwWjd2xT3tD48cgx/view?usp=sharing)
 
-J’ai fait deux stages chez deux firmes de gestion d’actifs, où j’ai travaillé sur les opérations de portefeuille et l’analyse de données. J’ai construit des modèles pendant mes études. J’ai travaillé sur des problématiques concrètes d’investissement. Et j’ai fait des erreurs — mais j’apprends toujours.
+J’ai fait deux stages chez deux firmes de gestion d’actifs, où j’ai travaillé sur les opérations de portefeuille et l’analyse de données. J’ai construit des modèles pendant mes études. J’ai travaillé sur des problématiques concrètes d’investissement. Et j’ai fait des erreurs, mais j’apprends toujours.
 
 J’apprends tout ce que je peux :
 
@@ -46,7 +46,7 @@ J’apprends tout ce que je peux :
 - Options, produits dérivés, stratégies macro
 - Python, MATLAB
 
-J’ai aussi compris que la finance va au-delà des marchés. Je m’intéresse désormais aussi à la finance d’entreprise, la banque d’investissement, et d’autres domaines. Je n’ai pas de chemin tracé à l’avance. Je suis ouvert à toute opportunité qui me permettra d’apprendre, de relever de vrais défis, et de progresser avec des gens motivés et compétents — que ce soit en recherche, en stratégie, en gestion d’actifs, ou dans un domaine auquel je n’ai même pas encore pensé.
+J’ai aussi compris que la finance va au-delà des marchés. Je m’intéresse désormais aussi à la finance d’entreprise, la banque d’investissement, et d’autres domaines. Je n’ai pas de chemin tracé à l’avance. Je suis ouvert à toute opportunité qui me permettra d’apprendre, de relever de vrais défis, et de progresser avec des gens motivés et compétents, que ce soit en recherche, en stratégie, en gestion d’actifs, ou dans un domaine auquel je n’ai même pas encore pensé.
 
 ---
 
@@ -64,7 +64,7 @@ Chaque projet présenté ici reflète quelque chose qui m’a intrigué, posé p
 
 ## Contact
 
-En tant que nouveau diplômé, je cherche une opportunité de stage ou de poste junior pour continuer mon développement. Mais au-delà de ça, je cherche une vraie chance — un endroit où continuer d’apprendre, contribuer, et faire partie de quelque chose de concret.
+En tant que nouveau diplômé, je cherche une opportunité de stage ou de poste junior pour continuer mon développement. Mais au-delà de ça, je cherche une vraie chance : un endroit où continuer d’apprendre, contribuer, et faire partie de quelque chose de concret.
 
 Si vous êtes recruteur, mentor, ou simplement quelqu’un qui souhaite échanger, n’hésitez pas à me contacter !
 
