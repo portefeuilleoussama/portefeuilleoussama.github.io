@@ -69,7 +69,7 @@ En tant que nouveau diplômé, je cherche une opportunité de stage ou de poste 
 Si vous êtes recruteur, mentor, ou simplement quelqu’un qui souhaite échanger, n’hésitez pas à me contacter !
 
 📩 [oussama.elhadi@hotmail.com](mailto:oussama.elhadi@hotmail.com)  
-📄 [Mon CV](https://drive.google.com/file/d/1nqpIMfxRckIDTwYX2-Tgxe1KCJKpM4lp/view?usp=sharing)  
+📄 [Mon CV](https://drive.google.com/file/d/1A09MST0Zf_hhSK1HuY9EFd4HHRs79Cis/view?usp=sharing)  
 🔗 [LinkedIn](https://www.linkedin.com/in/ousselhadi/)  
 📞 438-866-7022
 
