@@ -26,7 +26,7 @@ Pas votre portfolio typique. Je ne suis pas ici pour impressionner avec des buzz
 
 ## Qui suis-je ? (Mon histoire)
 
-Ma passion pour la finance n’est pas théorique, mais née dans le concret. En mars 2020, alors que les marchés s’effondraient, j’ai transformé un compte de trading de 2 500 $ en environ 8 000 $ en un peu plus de 8 jours. De la chance? Assurément. Mais pour moi, c’était une étincelle.
+Ma passion pour la finance n’est pas théorique, mais née dans le concret. En mars 2020, alors que les marchés s’effondraient, j'ai faut le saut et mon compte a quadruplé en un peu plus d'une semaine. Du timing ? La chance ? Absolument, et je ne prétendrai pas le contraire. Mais c'est cette semaine-là qui a tout déclenché.
 
 Depuis, je continue de trader en parallèle, surtout des indices et des matières premières. Après mon baccalauréat et une expérience comme conseiller financier, j’ai voulu en apprendre encore plus. Alors je suis retourné aux études pour faire un diplôme de deuxième cycle.
 
